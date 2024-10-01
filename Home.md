@@ -1,0 +1,1 @@
+Welcome to the 2024-CONTROL-VOZ-HOME-ASSISTANT wiki!
