@@ -8,8 +8,8 @@ Ejemplo:
 ## **Sprint 1**
 * **[Dashboard]** _Creación del repositorio._ | Lautaro López.
 * **[Dashboard]** _Inicialización de la aplicación con NextJs, Shadcn._ | Lautaro López.
-* **[WemosD1]** _test Coneccion Wifi, WebSoket envio de datos binario, lectura ADC._ | Nicolas Pacheco.
-* **[Perisfericos]** _Test conecciones, calibracion microfono._ | Nicolas Pacheco.
-* **[Perisfericos]** | Implementacion fallida | _pre-amplificador microfono._ | Nicolas Pacheco.
-* **[WemosD1]** | Inestable | _coneccion servidor Websoket local._ | Nicolas Pacheco.
-* **[Server]**  _Test server websoket, test cliente websoket, con NodeJs, Html._ | Nicolas Pacheco.
+* **[WemosD1]** _Test conexión Wifi, WebSocket envio de datos binario, lectura ADC._ | Nicolas Pacheco.
+* **[Periféricos]** _Test conexiones, calibración micrófono._ | Nicolas Pacheco.
+* **[Periféricos]** _Implementación fallida pre-amplificador micrófono._ | Nicolas Pacheco.
+* **[WemosD1]** _Inestable. Conexión servidor Websocket local._ | Nicolas Pacheco.
+* **[Server]**  _Test server websocket, test cliente websocket, con NodeJs, Html._ | Nicolas Pacheco.
