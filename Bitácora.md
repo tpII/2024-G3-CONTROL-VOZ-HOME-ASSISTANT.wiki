@@ -13,3 +13,7 @@ Ejemplo:
 * **[Periféricos]** _Implementación fallida pre-amplificador micrófono._ | Nicolas Pacheco.
 * **[WemosD1]** _Inestable. Conexión servidor Websocket local._ | Nicolas Pacheco.
 * **[Server]**  _Test server websocket, test cliente websocket, con NodeJs, Html._ | Nicolas Pacheco.
+* **[Whisper]**  Armado del server de Whisper como servicio. Pruebas iniciales de decodificacion de audio a texto | Augusto Borromeo.
+* **[Whisper]**  Refinamiento en el tiempo de ejecucion de la decodificacion del audio | Augusto Borromeo.
+* **[Whisper]**  PoC de Home Assistant y definicion del front | Augusto Borromeo.
+* **[DevOps]**   Armado y configuracion inical del docker-compose. Dockerizacion de whisper-server | Augusto Borromeo.
