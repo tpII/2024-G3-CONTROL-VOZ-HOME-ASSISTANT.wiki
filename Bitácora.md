@@ -17,3 +17,6 @@ Ejemplo:
 * **[Whisper]**  Refinamiento en el tiempo de ejecucion de la decodificacion del audio | Augusto Borromeo.
 * **[Whisper]**  PoC de Home Assistant y definicion del front | Augusto Borromeo.
 * **[DevOps]**   Armado y configuracion inical del docker-compose. Dockerizacion de whisper-server | Augusto Borromeo.
+* **[Server]**   Creación del servidor usando Rails-api para | Emilio Ballardini
+* **[Server]**   Implementación de registro, login y logout para usuarios usando la Dashboard| Emilio Ballardini
+* **[Server]**   Implementación (base) de la comunicación Wemos <-> Server (<-> ¿Dashboard?) <-> Whisper | Emilio Ballardini
