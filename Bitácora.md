@@ -20,3 +20,5 @@ Ejemplo:
 * **[Server]**   Creación del servidor usando Rails-api para | Emilio Ballardini
 * **[Server]**   Implementación de registro, login y logout para usuarios usando la Dashboard| Emilio Ballardini
 * **[Server]**   Implementación (base) de la comunicación Wemos <-> Server (<-> ¿Dashboard?) <-> Whisper | Emilio Ballardini
+**[Dashboard]** _Añadida pantalla sin conexión._ | Lautaro López.
+**[Dashboard]** _Migración de nextPWA a Serwist._ | Lautaro López.
