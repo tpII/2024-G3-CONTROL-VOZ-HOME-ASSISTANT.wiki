@@ -22,3 +22,4 @@ Ejemplo:
 * **[Server]**   Implementación (base) de la comunicación Wemos <-> Server (<-> ¿Dashboard?) <-> Whisper | Emilio Ballardini
 * **[Dashboard]** _Añadida pantalla sin conexión._ | Lautaro López.
 * **[Dashboard]** _Migración de nextPWA a Serwist._ | Lautaro López.
+* **[Dashboard]** _Creación de Dockerfile para el dashboard._ | Lautaro López.
