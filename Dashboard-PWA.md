@@ -37,3 +37,8 @@ o
 o 
 
 `bun install && bun run dev`
+
+Para iniciar la aplicación en un container de docker:
+
+`docker build --build-arg ENV_VARIABLE=value1 --build-arg NEXT_PUBLIC_ENV_VARIABLE=value2 -t my-app .`
+`docker run -p 3000:3000 -e ENV_VARIABLE=value1 -e NEXT_PUBLIC_ENV_VARIABLE=value2 my-app`
