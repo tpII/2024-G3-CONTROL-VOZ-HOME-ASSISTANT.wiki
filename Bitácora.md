@@ -23,3 +23,6 @@ Ejemplo:
 * **[Dashboard]** _Añadida pantalla sin conexión._ | Lautaro López.
 * **[Dashboard]** _Migración de nextPWA a Serwist._ | Lautaro López.
 * **[Dashboard]** _Creación de Dockerfile para el dashboard._ | Lautaro López.
+
+## **Sprint 2**
+* **[WemosD1]** _Test nuevas librerías de Websocket en WemosD1 como server, envió y recepción de datos._ | Nicolas Pacheco.
