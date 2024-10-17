@@ -25,4 +25,5 @@ Ejemplo:
 * **[Dashboard]** _Creación de Dockerfile para el dashboard._ | Lautaro López.
 
 ## **Sprint 2**
-* **[WemosD1]** _Test nuevas librerías de Websocket en WemosD1 como server, envió y recepción de datos._ | Nicolas Pacheco.
+* **[WemosD1]** _Test nuevas librerías de Websocket en WemosD1 como server, envio y recepción de datos._ | Nicolas Pacheco.
+* **[Dashboard]** _Añadida UI de Login y Registro._ | Lautaro López.
