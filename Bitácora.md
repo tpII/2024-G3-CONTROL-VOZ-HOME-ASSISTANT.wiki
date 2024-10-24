@@ -27,3 +27,5 @@ Ejemplo:
 ## **Sprint 2**
 * **[WemosD1]** _Test nuevas librerías de Websocket en WemosD1 como server, envio y recepción de datos._ | Nicolas Pacheco.
 * **[Dashboard]** _Añadida UI de Login y Registro._ | Lautaro López.
+* **[Server]**   Finalización de login, register y delete de usuarios | Emilio Ballardini
+* **[Server]**   Inicio de implementación de WebSockets para comunicación con la Wemos | Emilio Ballardini
