@@ -29,3 +29,7 @@ Ejemplo:
 * **[Dashboard]** _Añadida UI de Login y Registro._ | Lautaro López.
 * **[Server]**   Finalización de login, register y delete de usuarios | Emilio Ballardini
 * **[Server]**   Inicio de implementación de WebSockets para comunicación con la Wemos | Emilio Ballardini
+* **[Whisper]**   Deteccion de la palabra clave y envio del comando especifico | Augusto Borromeo
+* **[Whisper]**   Implementacion API Rest del whisper-server. Implementacion del method GET decode | Augusto Borromeo
+* **[Whisper]**   Implementacion de test de host, conexion y envio de request de whisper | Augusto Borromeo
+* **[Whisper]**   Dockerizacion de whipser y optimizacion del contenedor | Augusto Borromeo
