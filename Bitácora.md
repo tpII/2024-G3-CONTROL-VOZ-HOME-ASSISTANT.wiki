@@ -25,10 +25,11 @@ Ejemplo:
 * **[Dashboard]** _Creación de Dockerfile para el dashboard._ | Lautaro López.
 
 ## **Sprint 2**
-* **[WemosD1]** _Test nuevas librerías de Websocket en WemosD1 como server, envio y recepción de datos._ | Nicolas Pacheco.
+* **[WemosD1]**   _Test nuevas librerías de Websocket en WemosD1 como server, envio y recepción de datos._ | Nicolas Pacheco.
 * **[Dashboard]** _Añadida UI de Login y Registro._ | Lautaro López.
-* **[Server]**   Finalización de login, register y delete de usuarios | Emilio Ballardini
-* **[Server]**   Inicio de implementación de WebSockets para comunicación con la Wemos | Emilio Ballardini
+* **[Server]**    Finalización de login, register y delete de usuarios | Emilio Ballardini
+* **[Server]**    Inicio de implementación de WebSockets para comunicación con la Dashboard | Emilio Ballardini
+* **[Server]**    Implementación de script UDP para comunicación con Wemos D1 | Emilio Ballardini
 * **[Whisper]**   Deteccion de la palabra clave y envio del comando especifico | Augusto Borromeo
 * **[Whisper]**   Implementacion API Rest del whisper-server. Implementacion del method GET decode | Augusto Borromeo
 * **[Whisper]**   Implementacion de test de host, conexion y envio de request de whisper | Augusto Borromeo
