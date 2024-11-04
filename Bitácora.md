@@ -34,3 +34,5 @@ Ejemplo:
 * **[Whisper]**   Implementacion API Rest del whisper-server. Implementacion del method GET decode | Augusto Borromeo
 * **[Whisper]**   Implementacion de test de host, conexion y envio de request de whisper | Augusto Borromeo
 * **[Whisper]**   Dockerizacion de whipser y optimizacion del contenedor | Augusto Borromeo
+* **[Dashboard]** _Implementación de autenticación con middleware._ | Lautaro López.
+* **[Dashboard]** _Implementación de conexión con el servidor vía websocket._ | Lautaro López.
