@@ -36,3 +36,4 @@ Ejemplo:
 * **[Whisper]**   Dockerizacion de whipser y optimizacion del contenedor | Augusto Borromeo
 * **[Dashboard]** _Implementación de autenticación con middleware._ | Lautaro López.
 * **[Dashboard]** _Implementación de conexión con el servidor vía websocket._ | Lautaro López.
+* **[Server]**    Saco el servidor UDP a otro servicio aparte del docker-compose. Corre en Python | Emilio Ballardini
